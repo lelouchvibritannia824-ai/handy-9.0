@@ -1,0 +1,8 @@
+TASCHENHANDY 0.9 (Fabric, Minecraft 1.21.11) - noch nicht kompiliert oder getestet
+
+JAR BAUEN: Ordner inkl. .github in ein GitHub-Repository hochladen > Actions > "JAR bauen" >
+Artifacts "taschenhandy-jar". Mit Fabric API in den mods-Ordner.
+
+ANMELDEN: Handy > Konto > E-Mail und Passwort von der Website. Adden geht auf der Website.
+Anrufe laufen vorerst nur ueber die Website.
+config/taschenhandy-web.json enthaelt deinen Anmeldeschluessel: nicht weitergeben.

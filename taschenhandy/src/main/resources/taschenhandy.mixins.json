@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "de.taschenhandy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MouseMixin",
+    "HandMixin",
+    "FovMixin",
+    "LayerMixin",
+    "PoseMixin",
+    "SelfieMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

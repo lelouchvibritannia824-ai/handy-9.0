@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "taschenhandy",
+  "version": "0.9.0",
+  "name": "Taschenhandy",
+  "description": "Clientseitiges Handy: 3D-Handy mit Kamera, Chats ueber die Handy-Website.",
+  "environment": "client",
+  "mixins": ["taschenhandy.mixins.json"],
+  "entrypoints": { "client": ["de.taschenhandy.TaschenhandyClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
